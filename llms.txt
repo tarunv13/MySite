@@ -20,7 +20,7 @@ Open to doctoral research and collaborations in conservation behaviour, engaging
 - Wildlife Crime Control Bureau, volunteer analyst (2021-2022); WCS-India Counter Wildlife Trafficking programme (2022-2023): online trade monitoring, 50+ Hindi and Telugu trade codewords, text classifier.
 - C-TARA, IIT Bombay with Kalpavriksh (2022-2024): Protected Area Update database of 6,000+ conservation news reports.
 - ATREE with the University of Oxford (Oct 2024-Oct 2025): led the India component of the evaluation of UNEP's Tide Turners Plastic Challenge, under PIs Dr Diogo Veríssimo and Dr Saloni Bhatia.
-- Independent researcher since October 2025.
+- Conservation researcher (independent) since October 2025.
 
 ## Work
 - [UNEP Tide Turners Plastic Challenge impact evaluation](https://doi.org/10.31235/osf.io/48gbd_v1): programme by UNEP, delivered in India by WWF-India and the Centre for Environment Education, evaluated by the University of Oxford and ATREE. Verma, Bhatia, Sinclair, Ribeiro & Veríssimo (2026), From knowledge to behaviour change: a mixed-methods evaluation of the Tide Turners Plastic Challenge in India. SocArXiv preprint, in review at Environment & Behavior.
